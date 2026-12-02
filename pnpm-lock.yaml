@@ -181,9 +181,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  minimatch@>=10.0.0 <11.0.1: ^11.0.1
-
 importers:
 
   .:
@@ -256,7 +253,7 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(prettier@3.10.1)
       shadcn:
-        specifier: ^4.23.0
+        specifier: ^4.23.1
         version: 4.23.1
       typescript:
         specifier: ~6.0.2
