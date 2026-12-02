@@ -7,7 +7,8 @@
       "name": "theme",
       "type": "registry:theme",
       "title": "Exi's Theme",
-      "description": "Full palette (neutral, 0 radius, brand gradient utilities bg-brand-gradient and text-brand-gradient, focus ring, cursors) overriding base tokens.",
+      "description": "Full palette (neutral, 0 radius, brand gradient utilities bg-brand-gradient and text-brand-gradient, focus ring, cursors) and the Geist Mono font, overriding base tokens.",
+      "dependencies": ["@fontsource-variable/geist-mono"],
       "cssVars": {
         "light": {
           "radius": "0",
@@ -87,6 +88,8 @@
           "brand-text-2": "oklch(0.798 0.093 258.1)"
         },
         "theme": {
+          "font-heading": "var(--font-mono)",
+          "font-mono": "'Geist Mono Variable', monospace",
           "color-brand-1": "var(--brand-1)",
           "color-brand-2": "var(--brand-2)",
           "color-brand-gradient-foreground": "var(--brand-gradient-foreground)",
@@ -96,6 +99,7 @@
         }
       },
       "css": {
+        "@import \"@fontsource-variable/geist-mono\"": {},
         "@keyframes brand-gradient": {
           "0%, 100%": {
             "background-position": "0% 50%"
@@ -160,6 +164,9 @@
           },
           "button:not(:disabled), [role='button']:not(:disabled), [role='menuitem'], [role='option'], label:has(button), summary": {
             "cursor": "pointer"
+          },
+          "html": {
+            "@apply font-mono": {}
           }
         }
       }

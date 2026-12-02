@@ -40,8 +40,11 @@ pnpm dlx shadcn@latest add @exi/theme --overwrite
 `"registries": { "@exi": "https://exi66.github.io/starter/r/{name}.json" }`, затем:
 
 ```bash
-pnpm dlx shadcn@latest apply b1oVxvbE
 pnpm dlx shadcn@latest add @exi/theme
 ```
+
+Тема даёт все цвета, радиус, фокус-кольцо, курсоры и шрифт Geist Mono, накатывать перед ней пресет не нужно. Стиль
+компонентов (`base-sera`) в неё не входит: если нужен и он — `pnpm dlx shadcn@latest apply b1oVxvbE`, а после него снова
+тему с `--overwrite`.
 
 Тема правится только здесь, в `registry.json`, и публикуется новым тегом.

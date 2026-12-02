@@ -11,7 +11,9 @@ UI text and user docs are in Russian.
   `pnpm registry:build && pnpm dlx shadcn@latest add ./public/r/theme.json --overwrite`.
 - **A project made from the template** (no `registry.json`): the theme comes from `@exi/theme`. Never edit the
   theme parts of `src/index.css` (`:root`, `.dark`, `@theme inline`, `@layer base`) by hand; change them in the
-  starter and reinstall with `pnpm dlx shadcn@latest add @exi/theme --overwrite`. Project-only CSS goes below.
+  starter and reinstall with `pnpm dlx shadcn@latest add @exi/theme --overwrite`. The theme is the full
+  palette (colours, radius, focus ring, font) and needs no preset applied first; the preset only sets component style.
+  Project-only CSS goes below.
 
 ## Commands
 
