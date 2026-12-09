@@ -48,3 +48,15 @@ pnpm dlx shadcn@latest add @exi/theme
 тему с `--overwrite`.
 
 Тема правится только здесь, в `registry.json`, и публикуется новым тегом.
+
+## Знак exi
+
+Компоненты `ItalicMark`, `InfinityMark`, `LinesMark` (надпись «exi», линиями, по желанию с анимацией рисования и брендовым градиентом) ставятся командой:
+
+```bash
+pnpm dlx shadcn@latest add @exi/marks
+```
+
+```tsx
+<InfinityMark animated gradient className="w-48" />
+```

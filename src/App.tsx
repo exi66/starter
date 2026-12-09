@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Moon, Sun } from 'lucide-react';
 import { useTheme } from '@/components/theme-provider';
+import { InfinityMark, ItalicMark, LinesMark } from '@/components/marks';
 import { Button } from '@/components/ui/button';
 import { SUPPORTED_LANGUAGES, setLanguage } from '@/lib/i18n';
 import logo from '@/assets/brand/logo.svg';
@@ -57,6 +58,16 @@ export default function App() {
           <Button>Primary</Button>
           <Button variant="secondary">Secondary</Button>
           <Button variant="outline">Outline</Button>
+        </div>
+        <div className="flex flex-wrap items-center gap-8">
+          <ItalicMark animated gradient className="w-48" />
+          <InfinityMark animated gradient className="w-48" />
+          <LinesMark animated gradient className="w-48" />
+        </div>
+        <div className="flex flex-wrap items-center gap-8">
+          <ItalicMark gradient className="w-48" />
+          <InfinityMark gradient className="w-48" />
+          <LinesMark gradient className="w-48" />
         </div>
       </main>
     </div>

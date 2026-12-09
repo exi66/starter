@@ -170,6 +170,18 @@
           }
         }
       }
+    },
+    {
+      "name": "marks",
+      "type": "registry:component",
+      "title": "exi marks",
+      "description": "The \"exi\" lettering as React components (ItalicMark, InfinityMark, LinesMark): lines with currentColor or the brand gradient, optional drawing animation (animated).",
+      "files": [
+        {
+          "path": "src/components/marks.tsx",
+          "type": "registry:component"
+        }
+      ]
     }
   ]
 }
