@@ -6,10 +6,23 @@
     "components_other": "{{count}} components installed"
   },
   "theme": {
-    "light": "Light theme",
-    "dark": "Dark theme"
+    "toggle": "Toggle theme"
   },
   "language": {
-    "switch": "Language: {{lang}}"
+    "label": "Language"
+  },
+  "nav": {
+    "menu": "Menu",
+    "close": "Close",
+    "toTop": "Back to top",
+    "section": "Section",
+    "first": "First page",
+    "firstText": "What the first page has.",
+    "second": "Second page",
+    "secondText": "What the second page has."
+  },
+  "footer": {
+    "builtBy": "Built by",
+    "sourceCode": "Source code is available on"
   }
 }

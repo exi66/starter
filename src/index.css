@@ -207,3 +207,9 @@
     animation: none;
     }
 }
+
+/* The page's width, as on exi.moe. */
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+}

@@ -7,7 +7,8 @@
 
 1. **Use this template** → склонировать → `pnpm install`.
 2. Заменить `starter` на имя проекта: `name` в `package.json`, `APP_NAME` в `src/lib/app.ts`, `.env` (адрес,
-   название, описание для превью ссылок), `app.title` в `src/messages/*.json`.
+   название, описание для превью ссылок), `app.title` в `src/messages/*.json`, `SOURCE_URL` там же, в `app.ts`, и меню в
+   `src/lib/nav.ts` (пустой массив — без меню; демо-пункты `nav.*` удалить из сообщений).
 3. Удалить `registry.json` и `default.json` — они нужны только самому стартеру.
 4. `pnpm dev`.
 
